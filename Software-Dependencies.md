@@ -12,6 +12,7 @@
 #### Python packages ####
 
 * graphviz >= 0.5.2
+* xgboost >= 0.60
 * lightgbm >= 2.1.0
 * pandas >= 0.20.3
 * matplotlib >= 2.0.2
