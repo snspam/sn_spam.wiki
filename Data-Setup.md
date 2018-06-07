@@ -3,7 +3,7 @@ Only source code is included in this repository. You can follow the directions b
 * **YouTube**: Download the [*YouTube Dataset*](http://mlg.ucd.ie/yt/).
     * Follow the preprocessing steps in the `independent/data/youtube/readme.md` file.
 * **Twitter**: The tweet ids for the [*HSpam14 Dataset*](https://www.ntu.edu.sg/home/axsun/datasets.html) can be downloaded, but will then need to be hydrated to gain access to the actual content.
-* **SoundButt**: Please email Jonathan Brophy at jbrophy@cs.uoregon.edu to request this dataset.
+* **SoundButt**: Please email machinelearning7887@gmail.com to request this dataset.
 
 The default directory structure of this application is as follows:
 
